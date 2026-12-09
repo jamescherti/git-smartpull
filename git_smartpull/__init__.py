@@ -19,8 +19,8 @@
 """The entry-point of git-smartpull."""
 
 
-def command_line_interface():
-    """The command-line interface."""
+def command_line_interface() -> None:
+    """Run the command-line interface."""
 
 
 if __name__ == "__main__":
